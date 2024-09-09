@@ -1,0 +1,247 @@
+[00:00:02:89] 🚀 Pytcpl launched!
+[00:00:02:89] ⚙️ Configuration located in /data/eliza/pytcpl/src/pipeline/../../config
+[00:00:02:89] 📜 Running pipeline for 24 assay endpoints (See 'config/aeid_list.in')
+[00:00:02:89] 🧩 Engine: instance_id=0, instances_total=1
+
+[00:00:02:90] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:00:03:43] 🌱 Start processing new assay endpoint: NVS_ENZ_hAChE (aeid=381)
+[00:00:03:44] ⏳ Fetching raw data..
+[00:00:03:47] ℹ️ Loaded 1708 single datapoints
+[00:00:03:47] 🌡️ Computing efficacy cutoff
+[00:00:04:44] 💻 Processing (fit (loss) & hit) 154 concentration-response series
+[00:00:30:43] 💽 Writing output data to DB (~0.11 MB)..
+[00:00:30:51] 🥕 Assay endpoint processing completed
+
+[00:00:30:51] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:00:30:55] 🌱 Start processing new assay endpoint: NVS_ENZ_hES (aeid=441)
+[00:00:30:55] ⏳ Fetching raw data..
+[00:00:30:59] ℹ️ Loaded 2012 single datapoints
+[00:00:30:59] 🌡️ Computing efficacy cutoff
+[00:00:31:60] 💻 Processing (fit (loss) & hit) 194 concentration-response series
+[00:01:10:97] 💽 Writing output data to DB (~0.13 MB)..
+[00:01:10:99] 🥕 Assay endpoint processing completed
+
+[00:01:10:99] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:01:11:03] 🌱 Start processing new assay endpoint: NVS_ENZ_rAChE (aeid=593)
+[00:01:11:03] ⏳ Fetching raw data..
+[00:01:11:06] ℹ️ Loaded 1548 single datapoints
+[00:01:11:06] 🌡️ Computing efficacy cutoff
+[00:01:11:82] 💻 Processing (fit (loss) & hit) 121 concentration-response series
+[00:01:35:73] 💽 Writing output data to DB (~0.09 MB)..
+[00:01:35:76] 🥕 Assay endpoint processing completed
+
+[00:01:35:76] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:01:35:80] 🌱 Start processing new assay endpoint: NVS_ENZ_rCOMT (aeid=597)
+[00:01:35:80] ⏳ Fetching raw data..
+[00:01:35:82] ℹ️ Loaded 623 single datapoints
+[00:01:35:82] 🌡️ Computing efficacy cutoff
+[00:01:36:16] 💻 Processing (fit (loss) & hit) 65 concentration-response series
+[00:01:47:29] 💽 Writing output data to DB (~0.05 MB)..
+[00:01:47:31] 🥕 Assay endpoint processing completed
+
+[00:01:47:31] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:01:47:36] 🌱 Start processing new assay endpoint: NVS_ENZ_rMAOAC (aeid=601)
+[00:01:47:37] ⏳ Fetching raw data..
+[00:01:47:38] ℹ️ Loaded 2040 single datapoints
+[00:01:47:38] 🌡️ Computing efficacy cutoff
+[00:01:48:35] 💻 Processing (fit (loss) & hit) 205 concentration-response series
+[00:02:41:91] 💽 Writing output data to DB (~0.15 MB)..
+[00:02:41:96] 🥕 Assay endpoint processing completed
+
+[00:02:41:96] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:02:42:00] 🌱 Start processing new assay endpoint: NVS_ENZ_rMAOAP (aeid=603)
+[00:02:42:01] ⏳ Fetching raw data..
+[00:02:42:03] ℹ️ Loaded 1180 single datapoints
+[00:02:42:03] 🌡️ Computing efficacy cutoff
+[00:02:42:66] 💻 Processing (fit (loss) & hit) 116 concentration-response series
+[00:03:07:02] 💽 Writing output data to DB (~0.08 MB)..
+[00:03:07:03] 🥕 Assay endpoint processing completed
+
+[00:03:07:03] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:03:07:06] 🌱 Start processing new assay endpoint: NVS_ENZ_rMAOBC (aeid=605)
+[00:03:07:07] ⏳ Fetching raw data..
+[00:03:07:10] ℹ️ Loaded 1429 single datapoints
+[00:03:07:10] 🌡️ Computing efficacy cutoff
+[00:03:07:85] 💻 Processing (fit (loss) & hit) 142 concentration-response series
+[00:03:37:65] 💽 Writing output data to DB (~0.10 MB)..
+[00:03:37:68] 🥕 Assay endpoint processing completed
+
+[00:03:37:68] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:03:37:72] 🌱 Start processing new assay endpoint: NVS_ENZ_rMAOBP (aeid=607)
+[00:03:37:72] ⏳ Fetching raw data..
+[00:03:37:74] ℹ️ Loaded 1412 single datapoints
+[00:03:37:75] 🌡️ Computing efficacy cutoff
+[00:03:38:50] 💻 Processing (fit (loss) & hit) 138 concentration-response series
+[00:04:01:58] 💽 Writing output data to DB (~0.10 MB)..
+[00:04:01:60] 🥕 Assay endpoint processing completed
+
+[00:04:01:60] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:04:01:62] 🌱 Start processing new assay endpoint: NVS_GPCR_bAdoR_NonSelective (aeid=609)
+[00:04:01:62] ⏳ Fetching raw data..
+[00:04:01:65] ℹ️ Loaded 1168 single datapoints
+[00:04:01:65] 🌡️ Computing efficacy cutoff
+[00:04:02:27] 💻 Processing (fit (loss) & hit) 118 concentration-response series
+[00:04:20:97] 💽 Writing output data to DB (~0.08 MB)..
+[00:04:21:00] 🥕 Assay endpoint processing completed
+
+[00:04:21:00] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:04:21:03] 🌱 Start processing new assay endpoint: NVS_GPCR_bDR_NonSelective (aeid=611)
+[00:04:21:03] ⏳ Fetching raw data..
+[00:04:21:06] ℹ️ Loaded 792 single datapoints
+[00:04:21:06] 🌡️ Computing efficacy cutoff
+[00:04:21:42] 💻 Processing (fit (loss) & hit) 62 concentration-response series
+[00:04:33:28] 💽 Writing output data to DB (~0.05 MB)..
+[00:04:33:30] 🥕 Assay endpoint processing completed
+
+[00:04:33:30] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:04:33:33] 🌱 Start processing new assay endpoint: NVS_GPCR_g5HT4 (aeid=614)
+[00:04:33:33] ⏳ Fetching raw data..
+[00:04:33:34] ℹ️ Loaded 1992 single datapoints
+[00:04:33:34] 🌡️ Computing efficacy cutoff
+[00:04:34:10] 💻 Processing (fit (loss) & hit) 155 concentration-response series
+[00:05:08:24] 💽 Writing output data to DB (~0.11 MB)..
+[00:05:08:26] 🥕 Assay endpoint processing completed
+
+[00:05:08:27] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:05:08:31] 🌱 Start processing new assay endpoint: NVS_GPCR_gMPeripheral_NonSelective (aeid=620)
+[00:05:08:31] ⏳ Fetching raw data..
+[00:05:08:39] ℹ️ Loaded 1312 single datapoints
+[00:05:08:39] 🌡️ Computing efficacy cutoff
+[00:05:08:93] 💻 Processing (fit (loss) & hit) 106 concentration-response series
+[00:05:29:56] 💽 Writing output data to DB (~0.08 MB)..
+[00:05:29:59] 🥕 Assay endpoint processing completed
+
+[00:05:29:59] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:05:29:63] 🌱 Start processing new assay endpoint: NVS_GPCR_gOpiateK (aeid=621)
+[00:05:29:63] ⏳ Fetching raw data..
+[00:05:29:66] ℹ️ Loaded 2436 single datapoints
+[00:05:29:66] 🌡️ Computing efficacy cutoff
+[00:05:30:70] 💻 Processing (fit (loss) & hit) 194 concentration-response series
+[00:06:15:83] 💽 Writing output data to DB (~0.15 MB)..
+[00:06:15:86] 🥕 Assay endpoint processing completed
+
+[00:06:15:86] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:06:15:91] 🌱 Start processing new assay endpoint: NVS_GPCR_h5HT2A (aeid=622)
+[00:06:15:92] ⏳ Fetching raw data..
+[00:06:15:94] ℹ️ Loaded 1460 single datapoints
+[00:06:15:94] 🌡️ Computing efficacy cutoff
+[00:06:16:57] 💻 Processing (fit (loss) & hit) 117 concentration-response series
+[00:06:35:97] 💽 Writing output data to DB (~0.09 MB)..
+[00:06:35:99] 🥕 Assay endpoint processing completed
+
+[00:06:35:99] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:06:36:03] 🌱 Start processing new assay endpoint: NVS_GPCR_h5HT5A (aeid=623)
+[00:06:36:03] ⏳ Fetching raw data..
+[00:06:36:05] ℹ️ Loaded 1856 single datapoints
+[00:06:36:05] 🌡️ Computing efficacy cutoff
+[00:06:36:99] 💻 Processing (fit (loss) & hit) 176 concentration-response series
+[00:07:20:58] 💽 Writing output data to DB (~0.13 MB)..
+[00:07:20:61] 🥕 Assay endpoint processing completed
+
+[00:07:20:62] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:07:20:65] 🌱 Start processing new assay endpoint: NVS_GPCR_h5HT6 (aeid=624)
+[00:07:20:65] ⏳ Fetching raw data..
+[00:07:20:66] ℹ️ Loaded 1248 single datapoints
+[00:07:20:66] 🌡️ Computing efficacy cutoff
+[00:07:21:23] 💻 Processing (fit (loss) & hit) 116 concentration-response series
+[00:07:50:60] 💽 Writing output data to DB (~0.08 MB)..
+[00:07:50:62] 🥕 Assay endpoint processing completed
+
+[00:07:50:62] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:07:50:65] 🌱 Start processing new assay endpoint: NVS_GPCR_h5HT7 (aeid=625)
+[00:07:50:65] ⏳ Fetching raw data..
+[00:07:50:68] ℹ️ Loaded 1916 single datapoints
+[00:07:50:68] 🌡️ Computing efficacy cutoff
+[00:07:51:66] 💻 Processing (fit (loss) & hit) 180 concentration-response series
+[00:08:44:86] 💽 Writing output data to DB (~0.14 MB)..
+[00:08:44:90] 🥕 Assay endpoint processing completed
+
+[00:08:44:90] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:08:44:95] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdoRA1 (aeid=626)
+[00:08:44:95] ⏳ Fetching raw data..
+[00:08:44:97] ℹ️ Loaded 1695 single datapoints
+[00:08:44:97] 🌡️ Computing efficacy cutoff
+[00:08:45:81] 💻 Processing (fit (loss) & hit) 163 concentration-response series
+[00:09:28:76] 💽 Writing output data to DB (~0.12 MB)..
+[00:09:28:78] 🥕 Assay endpoint processing completed
+
+[00:09:28:78] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:09:28:83] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdoRA2a (aeid=627)
+[00:09:28:83] ⏳ Fetching raw data..
+[00:09:28:86] ℹ️ Loaded 1844 single datapoints
+[00:09:28:86] 🌡️ Computing efficacy cutoff
+[00:09:29:73] 💻 Processing (fit (loss) & hit) 181 concentration-response series
+[00:10:07:12] 💽 Writing output data to DB (~0.12 MB)..
+[00:10:07:15] 🥕 Assay endpoint processing completed
+
+[00:10:07:15] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:10:07:18] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdra2A (aeid=628)
+[00:10:07:18] ⏳ Fetching raw data..
+[00:10:07:20] ℹ️ Loaded 1208 single datapoints
+[00:10:07:20] 🌡️ Computing efficacy cutoff
+[00:10:07:76] 💻 Processing (fit (loss) & hit) 97 concentration-response series
+[00:10:30:17] 💽 Writing output data to DB (~0.07 MB)..
+[00:10:30:19] 🥕 Assay endpoint processing completed
+
+[00:10:30:19] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:10:30:21] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdra2C (aeid=629)
+[00:10:30:21] ⏳ Fetching raw data..
+[00:10:30:23] ℹ️ Loaded 1368 single datapoints
+[00:10:30:23] 🌡️ Computing efficacy cutoff
+[00:10:30:89] 💻 Processing (fit (loss) & hit) 131 concentration-response series
+[00:11:07:65] 💽 Writing output data to DB (~0.10 MB)..
+[00:11:07:68] 🥕 Assay endpoint processing completed
+
+[00:11:07:68] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:11:07:72] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdrb1 (aeid=630)
+[00:11:07:72] ⏳ Fetching raw data..
+[00:11:07:75] ℹ️ Loaded 1144 single datapoints
+[00:11:07:75] 🌡️ Computing efficacy cutoff
+[00:11:08:39] 💻 Processing (fit (loss) & hit) 112 concentration-response series
+[00:11:31:73] 💽 Writing output data to DB (~0.08 MB)..
+[00:11:31:77] 🥕 Assay endpoint processing completed
+
+[00:11:31:77] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:11:31:80] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdrb2 (aeid=631)
+[00:11:31:80] ⏳ Fetching raw data..
+[00:11:31:83] ℹ️ Loaded 880 single datapoints
+[00:11:31:83] 🌡️ Computing efficacy cutoff
+[00:11:32:30] 💻 Processing (fit (loss) & hit) 85 concentration-response series
+[00:11:51:71] 💽 Writing output data to DB (~0.07 MB)..
+[00:11:51:72] 🥕 Assay endpoint processing completed
+
+[00:11:51:72] #-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-
+
+[00:11:51:76] 🌱 Start processing new assay endpoint: NVS_GPCR_hAdrb3 (aeid=632)
+[00:11:51:76] ⏳ Fetching raw data..
+[00:11:51:78] ℹ️ Loaded 1138 single datapoints
+[00:11:51:78] 🌡️ Computing efficacy cutoff
+[00:11:52:28] 💻 Processing (fit (loss) & hit) 90 concentration-response series
+[00:12:07:21] 💽 Writing output data to DB (~0.06 MB)..
+[00:12:07:25] 🥕 Assay endpoint processing completed
+
+[00:12:07:25] 🎊 Pipeline completed!
+[00:12:07:25] 👋 Goodbye

@@ -1,0 +1,7 @@
+[00:00:02:48] 🚀 Pytcpl launched!
+[00:00:02:48] ⚙️ Configuration located in C:\Users\bossh\Documents\GitHub\pytcpl\src\pipeline\../../config
+[00:00:02:48] 📜 Running pipeline for 0 assay endpoints (See 'config/aeid_list.in')
+[00:00:02:48] 🧩 Engine: instance_id=2, instances_total=4
+
+[00:00:02:48] 🎊 Pipeline completed!
+[00:00:02:48] 👋 Goodbye
