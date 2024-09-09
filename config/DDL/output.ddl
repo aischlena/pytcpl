@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS `output` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `aeid` int unsigned NOT NULL,
+  `spid` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `dsstox_substance_id` varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `best_aic_model` varchar(10) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `hitcall` double DEFAULT NULL,
+  `ac50` double DEFAULT NULL,
+  `ac95` double DEFAULT NULL,
+  `acc` double DEFAULT NULL,
+  `actop` double DEFAULT NULL,
+  `bmd` double DEFAULT NULL,
+  `ac1sd` double DEFAULT NULL,
+  `top` double DEFAULT NULL,
+  `fitc` int DEFAULT NULL,
+  `cautionary_flags` JSON,
+  `conc` JSON,
+  `resp` JSON,
+  `fit_params` JSON,
+  PRIMARY KEY (`id`),
+  KEY `aeid` (`aeid`) USING BTREE,
+  KEY `spid` (`spid`)
+)

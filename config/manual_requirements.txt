@@ -1,0 +1,9 @@
+snakeviz
+pipreqs
+sphinx
+sphinx_rtd_theme
+build
+matplotlib
+s3fs
+openpyxl
+git+https://github.com/streamlit/files-connection
