@@ -1,0 +1,38 @@
+{
+  "@renku_data_type": "renku.domain_model.project.Project",
+  "@renku_oid": "project",
+  "agent_version": "2.4.1",
+  "annotations": [],
+  "creator": {
+    "@renku_data_type": "renku.domain_model.provenance.agent.Person",
+    "@renku_data_value": {
+      "affiliation": null,
+      "alternate_name": null,
+      "email": "gasserli@ethz.ch",
+      "id": "mailto:gasserli@ethz.ch",
+      "name": "Lili Gasser"
+    }
+  },
+  "date_created": {
+    "@renku_data_type": "datetime.datetime",
+    "@renku_data_value": "2024-09-09T16:43:19.345493+02:00"
+  },
+  "description": null,
+  "id": "/projects/gasserli/pytcpl",
+  "keywords": [],
+  "minimum_renku_version": "2.4.0",
+  "name": "pytcpl",
+  "template_metadata": {
+    "@renku_data_type": "renku.domain_model.project.ProjectTemplateMetadata",
+    "@renku_data_value": {
+      "immutable_template_files": [],
+      "metadata": "{\"__template_source__\": \"renku\", \"__template_ref__\": \"0.5.0\", \"__template_id__\": \"python-minimal\", \"__namespace__\": \"gasserli\", \"__sanitized_project_name__\": \"\", \"__repository__\": \"\", \"__project_slug__\": \"\", \"__project_description__\": null, \"__renku_version__\": \"2.4.1\", \"__name__\": \"pytcpl\", \"name\": \"pytcpl\", \"__template_version__\": \"0.5.0\", \"__automated_update__\": true}",
+      "ssh_supported": true,
+      "template_id": "python-minimal",
+      "template_ref": "0.5.0",
+      "template_source": "renku",
+      "template_version": "0.5.0"
+    }
+  },
+  "version": 10
+}
