@@ -51,8 +51,15 @@ python src/pipeline/pipeline_main.py --instance_id 0 --instances_total 1
     - `python src/pipeline/pipeline_main.py --instance_id 0 --instances_total 2` on one machine and
     - `python src/pipeline/pipeline_main.py --instance_id 1 --instances_total 2` on another machine
   
-#### Further automation steps
+#### ICE annotation and cytotoxicity estimation
+
 - [Generate](src/pipeline/pipeline_wrapup.py) per-chemical-results from all processed assay endpoints
+    - `python src/pipeline/pipeline_wrapup.py --instance_id 0 --instances_total 1`
+
+Note: Cytotoxicity estimates are made for all assays, but only make sense for non-cell-based target assays. Use hitcall or hitcall_c product (without and with cytotoxicity correction respectively) as needed.
+
+#### Further automation steps
+
 - [Fetch](src/utils/generating_code/fetch_db_tables.py) relevant metadata tables from invitrodb
 - [Remove](src/utils/generating_code/remove_output_files_not_in_aeid_list.py) output files NOT contained in [aeid_list.in](config/aeid_list.in)
 
