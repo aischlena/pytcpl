@@ -6,3 +6,5 @@ data/metadata/*csv filter=lfs diff=lfs merge=lfs -text
 data/metadata/subset/assay_info_distinct_values.json filter=lfs diff=lfs merge=lfs -text
 data/metadata/subset/assay_info_distinct_values/assay_component_endpoint_desc.out filter=lfs diff=lfs merge=lfs -text
 data/metadata/subset/*png filter=lfs diff=lfs merge=lfs -text
+data/output_final/assay_overview_all.csv filter=lfs diff=lfs merge=lfs -text
+data/output_final/processed_assays.csv filter=lfs diff=lfs merge=lfs -text
