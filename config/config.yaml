@@ -29,7 +29,7 @@ threshold_cytotox_min_test: 0.8
 threshold_cytotox_default_pt: 3
 threshold_cytotox_hitc_num: 0.9
 
-aeid_list_manual: 0
+aeid_list_manual: 1
 file_format: .parquet.gzip
 instance_id: 0
 instances_total: 4
