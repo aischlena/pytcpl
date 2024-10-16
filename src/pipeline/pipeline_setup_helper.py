@@ -39,7 +39,8 @@ def generate_balanced_aeid_list(config, df):
     num_aeids = len(aeids)
     tasks_per_instance = (len(aeids) + config['instances_total'] - 1) // config['instances_total']
     distributed_tasks = distribute_aeids_to_instances(aeids, config['instances_total'])
-    with open(AEIDS_LIST_PATH, "w") as file:
+    parallel_aeidlist_path = AEIDS_LIST_PATH.split(".in")[0]+"_parallel"+".in"
+    with open(parallel_aeidlist_path, "w") as file:
         for i, instance_tasks in enumerate(distributed_tasks):
             for task_id in instance_tasks[:tasks_per_instance]:
                 file.write(str(task_id) + "\n")
@@ -92,7 +93,6 @@ def omit_assays_from_ice_curation(df):
     df = df[~((df['intended_target_family'] == 'background measurement') | (df['assay_function_type'] == 'background control'))]
     return df
 
-
 def subset_for_candidate_assay_endpoints():
     """
     Subset for candidate assay endpoints.
@@ -100,14 +100,12 @@ def subset_for_candidate_assay_endpoints():
     os.makedirs(METADATA_SUBSET_DIR_PATH, exist_ok=True)
     dest_path = os.path.join(METADATA_SUBSET_DIR_PATH, f"candidate_assay_endpoints.parquet.gzip")
     df1 = get_count_and_hit_ratio()
-    df2 = filter_on_assay_format_type()  # Consider only cell-based assays
+    df2 = getdata_assay_format_type()  # Consider only cell-based assays
     df = df1.merge(df2, on="aeid", how="inner")
-    df = omit_assays_from_ice_curation(df)
     df.to_parquet(dest_path, compression='gzip')
     return df
 
-
-def filter_on_assay_format_type():
+def getdata_assay_format_type():
     """
     Filter assay endpoints on assay format type.
     """
@@ -115,9 +113,6 @@ def filter_on_assay_format_type():
             f"FROM assay_component_endpoint AS ace " \
             f"INNER JOIN assay_component AS ac ON ace.acid = ac.acid " \
             f"INNER JOIN assay AS a ON ac.aid = a.AID " \
-            f"WHERE assay_format_type IN ('cell-based') " \
-            # f"AND assay_function_type NOT IN ('background control') " \
-            # f"AND ace.analysis_direction = 'positive' AND signal_direction='gain' " \
 
     df = query_db(query)
     df = df.loc[:, ~df.columns.duplicated(keep='first')]
