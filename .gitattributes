@@ -1,1 +1,2 @@
 .renku/metadata/**    merge=renkumerge
+data/assays_info_full.csv filter=lfs diff=lfs merge=lfs -text
